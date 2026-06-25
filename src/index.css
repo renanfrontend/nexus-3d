@@ -12,7 +12,11 @@ html, body, #root {
   overflow: hidden;
   background: #000;
   color: #fff;
-  cursor: none;
+  font-family: 'JetBrains Mono', 'Consolas', monospace;
+}
+
+h1, h2, h3, h4 {
+  font-family: 'Inter', 'Segoe UI', sans-serif;
 }
 
 @keyframes slide-up {
@@ -38,9 +42,13 @@ html, body, #root {
 }
 
 .glass {
-  background: rgba(0, 20, 40, 0.3);
+  background: rgba(0, 20, 40, 0.4);
   backdrop-filter: blur(20px);
   border: 1px solid rgba(0, 200, 255, 0.15);
+}
+
+.glass:hover {
+  border-color: rgba(0, 200, 255, 0.3);
 }
 
 ::-webkit-scrollbar { display: none; }
