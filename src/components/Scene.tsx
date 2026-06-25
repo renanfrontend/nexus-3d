@@ -7,7 +7,7 @@ import * as THREE from 'three'
 import ParticleField from './ParticleField'
 import NeuralNetwork from './NeuralNetwork'
 import HelmetModel from './HelmetModel'
-import FloatingRings from './FloatingRings'
+// import FloatingRings from './FloatingRings'
 import MatrixRain from './MatrixRain'
 import DataStream from './DataStream'
 import GridFloor from './GridFloor'
@@ -31,8 +31,8 @@ export default function Scene() {
 
       <Suspense fallback={null}>
         <HelmetModel />
-        <NeuralNetwork />
-        <FloatingRings />
+        {/* <NeuralNetwork /> */}
+        {/* <FloatingRings /> */}
         <ParticleField count={6000} />
         <MatrixRain count={2000} />
         <DataStream count={300} />

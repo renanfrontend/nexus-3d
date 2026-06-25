@@ -102,46 +102,29 @@ export default function HUD() {
       </nav>
 
       {/* ═══════════ HERO ═══════════ */}
-      <section id="hero" className="min-h-screen flex flex-col justify-center items-center px-8 pt-16 pointer-events-none">
-        <div className="text-center max-w-4xl w-full flex flex-col items-center">
+      <section id="hero" className="min-h-screen flex flex-col justify-center items-center px-8 pt-20 pointer-events-none">
+        <div className="text-center max-w-3xl w-full flex flex-col items-center">
           <img
             src={profile.avatar}
             alt={profile.name}
-            className="w-28 h-28 rounded-full border-2 border-green-500/50 shadow-[0_0_30px_rgba(0,255,65,0.3)] mb-6"
+            className="w-32 h-32 rounded-full border-2 border-green-400/60 shadow-[0_0_40px_rgba(0,255,65,0.4)] mb-8"
           />
-          <h1 className="text-5xl md:text-7xl font-black glow-text tracking-[8px]" style={{ fontFamily: "'Inter', sans-serif" }}>
+          <h1 className="text-5xl md:text-7xl font-black glow-text-bright tracking-[8px]" style={{ fontFamily: "'Inter', sans-serif" }}>
             {title}<span className="animate-pulse">_</span>
           </h1>
           {showContent && (
             <>
-              <p className="text-[10px] md:text-xs tracking-[4px] md:tracking-[6px] opacity-70 mt-3 animate-fade-in uppercase text-green-300">
+              <p className="text-sm md:text-base tracking-[6px] mt-4 animate-fade-in uppercase text-green-400 font-bold glow-text">
                 {profile.role}
               </p>
-              <p className="text-[10px] tracking-[2px] opacity-30 mt-1 animate-fade-in" style={{ animationDelay: '0.3s' }}>
-                {profile.location} · {profile.connections} conexões
+              <p className="text-xs tracking-[3px] text-green-300/80 mt-2 animate-fade-in" style={{ animationDelay: '0.3s' }}>
+                {profile.location}
               </p>
-              <p className="text-xs text-green-200/50 mt-6 max-w-2xl mx-auto leading-relaxed animate-fade-in" style={{ animationDelay: '0.5s' }}>
-                {profile.headline}
-              </p>
-              <div className="flex gap-3 justify-center mt-8 animate-fade-in pointer-events-auto flex-wrap" style={{ animationDelay: '1s' }}>
-                <a href={profile.github} target="_blank" rel="noopener" className="glass px-5 py-2 rounded-lg text-[10px] tracking-[2px] hover:border-green-400/50 transition-all">GITHUB</a>
-                <a href={profile.linkedin} target="_blank" rel="noopener" className="glass px-5 py-2 rounded-lg text-[10px] tracking-[2px] hover:border-green-400/50 transition-all">LINKEDIN</a>
-                <a href={`mailto:${profile.email}`} className="glass px-5 py-2 rounded-lg text-[10px] tracking-[2px] hover:border-green-400/50 transition-all glow-text">CONTATO</a>
-              </div>
 
-              {/* Quick Stats */}
-              <div className="flex gap-4 mt-10 animate-fade-in flex-wrap justify-center" style={{ animationDelay: '1.5s' }}>
-                {[
-                  { label: 'Experiência', value: '+5 anos' },
-                  { label: 'Empresas', value: '5' },
-                  { label: 'Repositórios', value: '57+' },
-                  { label: 'Certificações', value: '75+' },
-                ].map(s => (
-                  <div key={s.label} className="glass rounded-lg px-4 py-2 text-center">
-                    <div className="text-sm font-bold glow-text">{s.value}</div>
-                    <div className="text-[8px] uppercase tracking-[2px] opacity-60 mt-0.5">{s.label}</div>
-                  </div>
-                ))}
+              <div className="flex gap-4 justify-center mt-10 animate-fade-in pointer-events-auto flex-wrap" style={{ animationDelay: '1s' }}>
+                <a href={profile.github} target="_blank" rel="noopener" className="glass px-6 py-2.5 rounded-lg text-xs tracking-[3px] text-green-300 hover:text-green-100 hover:border-green-400/50 transition-all font-bold">GITHUB</a>
+                <a href={profile.linkedin} target="_blank" rel="noopener" className="glass px-6 py-2.5 rounded-lg text-xs tracking-[3px] text-green-300 hover:text-green-100 hover:border-green-400/50 transition-all font-bold">LINKEDIN</a>
+                <a href={`mailto:${profile.email}`} className="glass px-6 py-2.5 rounded-lg text-xs tracking-[3px] hover:border-green-400/50 transition-all font-bold glow-text-bright">CONTATO</a>
               </div>
             </>
           )}
@@ -151,8 +134,8 @@ export default function HUD() {
       {/* ═══════════ EXPERIENCE ═══════════ */}
       <section id="experience" className="px-6 md:px-16 py-24">
         <div className="max-w-5xl mx-auto">
-          <h2 className="text-2xl font-bold glow-text tracking-[6px] mb-2">{'// EXPERIÊNCIA PROFISSIONAL'}</h2>
-          <div className="w-20 h-[2px] bg-green-500/50 mb-12" />
+          <h2 className="text-2xl font-bold glow-text-bright tracking-[6px] mb-2">{'// EXPERIÊNCIA PROFISSIONAL'}</h2>
+          <div className="w-20 h-[2px] bg-green-400/70 mb-12" />
 
           <div className="relative">
             {/* Timeline line */}
@@ -191,8 +174,8 @@ export default function HUD() {
       {/* ═══════════ PROJECTS ═══════════ */}
       <section id="projects" className="px-6 md:px-16 py-24">
         <div className="max-w-6xl mx-auto">
-          <h2 className="text-2xl font-bold glow-text tracking-[6px] mb-2">{'// PROJETOS DESTACADOS'}</h2>
-          <div className="w-20 h-[2px] bg-green-500/50 mb-12" />
+          <h2 className="text-2xl font-bold glow-text-bright tracking-[6px] mb-2">{'// PROJETOS DESTACADOS'}</h2>
+          <div className="w-20 h-[2px] bg-green-400/70 mb-12" />
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-16">
             {highlightedProjects.map((p, i) => (
@@ -203,7 +186,7 @@ export default function HUD() {
                     {categoryLabels[p.category]}
                   </span>
                 </div>
-                <h3 className="text-lg font-bold text-white mb-2 group-hover:text-green-300 transition-colors">{p.title}</h3>
+                <h3 className="text-lg font-bold text-green-100 mb-2 group-hover:text-green-300 transition-colors">{p.title}</h3>
                 <p className="text-[10px] text-green-100/60 leading-relaxed mb-4">{p.description}</p>
                 <div className="flex flex-wrap gap-1.5 mb-4">
                   {p.tech.map(t => (
@@ -245,8 +228,8 @@ export default function HUD() {
       {/* ═══════════ SKILLS ═══════════ */}
       <section id="skills" className="px-6 md:px-16 py-24">
         <div className="max-w-6xl mx-auto">
-          <h2 className="text-2xl font-bold glow-text tracking-[6px] mb-2">{'// TECH STACK'}</h2>
-          <div className="w-20 h-[2px] bg-green-500/50 mb-12" />
+          <h2 className="text-2xl font-bold glow-text-bright tracking-[6px] mb-2">{'// TECH STACK'}</h2>
+          <div className="w-20 h-[2px] bg-green-400/70 mb-12" />
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-5">
             {(Object.entries(skills) as [string, string[]][]).map(([cat, items]) => {
@@ -272,8 +255,8 @@ export default function HUD() {
       {/* ═══════════ EDUCATION ═══════════ */}
       <section id="education" className="px-6 md:px-16 py-24">
         <div className="max-w-5xl mx-auto">
-          <h2 className="text-2xl font-bold glow-text tracking-[6px] mb-2">{'// FORMAÇÃO & CERTIFICAÇÕES'}</h2>
-          <div className="w-20 h-[2px] bg-green-500/50 mb-12" />
+          <h2 className="text-2xl font-bold glow-text-bright tracking-[6px] mb-2">{'// FORMAÇÃO & CERTIFICAÇÕES'}</h2>
+          <div className="w-20 h-[2px] bg-green-400/70 mb-12" />
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-10">
             {education.map((ed, i) => (
@@ -282,7 +265,7 @@ export default function HUD() {
                   <div className="w-2 h-2 rounded-full bg-green-500" style={{ boxShadow: '0 0 8px rgba(0,255,65,0.5)' }} />
                   <span className="text-[9px] tracking-[2px] text-green-400/70">{ed.period}</span>
                 </div>
-                <h3 className="text-sm font-bold text-white mb-1">{ed.institution}</h3>
+                <h3 className="text-sm font-bold text-green-100 mb-1">{ed.institution}</h3>
                 <p className="text-[10px] text-green-300/70 mb-2">{ed.degree}</p>
                 {ed.description && <p className="text-[9px] text-green-200/50 leading-relaxed">{ed.description}</p>}
               </div>
@@ -304,8 +287,8 @@ export default function HUD() {
       {/* ═══════════ CONTACT ═══════════ */}
       <section id="contact" className="px-6 md:px-16 py-24 flex items-center min-h-[60vh]">
         <div className="max-w-4xl mx-auto text-center w-full">
-          <h2 className="text-2xl font-bold glow-text tracking-[6px] mb-2">{'// CONTATO'}</h2>
-          <div className="w-20 h-[2px] bg-green-500/50 mx-auto mb-8" />
+          <h2 className="text-2xl font-bold glow-text-bright tracking-[6px] mb-2">{'// CONTATO'}</h2>
+          <div className="w-20 h-[2px] bg-green-400/70 mx-auto mb-8" />
           <p className="text-xs text-green-100/60 mb-10 max-w-xl mx-auto leading-relaxed">
             Disponível para projetos freelance, posições senior e colaborações em projetos inovadores.
           </p>

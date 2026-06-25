@@ -14,7 +14,7 @@ export default function HelmetModel() {
   })
 
   return (
-    <group ref={ref} scale={2.5} position={[0, 0, 0]}>
+    <group ref={ref} scale={1.8} position={[0, -1, -2]}>
       <primitive object={scene} />
     </group>
   )
