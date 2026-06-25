@@ -8,6 +8,23 @@ export interface Project {
   highlight?: boolean
 }
 
+export interface Experience {
+  role: string
+  company: string
+  type: string
+  period: string
+  location: string
+  description: string
+  tech: string[]
+}
+
+export interface Education {
+  institution: string
+  degree: string
+  period: string
+  description?: string
+}
+
 export const projects: Project[] = [
   {
     title: 'MWM Portal',
@@ -74,19 +91,92 @@ export const projects: Project[] = [
   },
 ]
 
+export const experiences: Experience[] = [
+  {
+    role: 'Desenvolvedor Frontend Sênior',
+    company: 'MWM Motores e Geradores',
+    type: 'Tempo integral',
+    period: 'Set 2025 — Presente',
+    location: 'São Paulo · Híbrido',
+    description: 'Modernização de sistemas corporativos e logísticos (MWM Portal e Bio Plantas). Dashboards de logística e qualidade com Google Charts, migração de UI legada para Tailwind CSS e Shadcn/UI. Orquestração de infraestrutura Azure com Docker e Azure Container Apps. CI/CD via Azure DevOps.',
+    tech: ['React', 'TypeScript', 'Vite', 'Tailwind CSS', 'Azure DevOps', 'Docker', 'Nginx', 'Spring Boot'],
+  },
+  {
+    role: 'Desenvolvedor Frontend SR',
+    company: 'Portal Telemedicina',
+    type: 'Tempo integral',
+    period: 'Out 2024 — Jan 2025',
+    location: 'Barueri, SP · Remoto',
+    description: 'Modelagem, documentação e implementação de interfaces responsivas com Angular. Foco em UI/UX, testes abrangentes e integração com APIs. CI/CD com GitHub Actions.',
+    tech: ['Angular', 'TypeScript', 'HTML', 'CSS', 'GitHub Actions'],
+  },
+  {
+    role: 'Desenvolvedor Frontend Pleno',
+    company: 'Olos Tecnologia',
+    type: 'Tempo integral',
+    period: 'Out 2023 — Jun 2024',
+    location: 'São Paulo · Presencial',
+    description: 'Desenvolvimento de interfaces com React e Next.js. Implementação de práticas UI/UX, layouts responsivos, CI/CD e integração com APIs. Styled Components e Material UI.',
+    tech: ['React', 'TypeScript', 'Next.js', 'Styled Components', 'Material UI', 'GitHub Actions'],
+  },
+  {
+    role: 'Desenvolvedor Frontend Pleno',
+    company: 'SAFIRA Soluções & Tecnologia',
+    type: 'Tempo integral',
+    period: 'Mar 2022 — Set 2023',
+    location: 'São Paulo · Híbrido',
+    description: 'Único frontend do projeto — definição de tecnologias e estruturação completa. Componentes reutilizáveis, autenticação JWT, Cloud AWS/Azure. Mentoria de devs júnior. Decisões técnicas de desempenho, escalabilidade e segurança.',
+    tech: ['React', 'TypeScript', 'CSS', 'JWT', 'AWS', 'Azure', 'CI/CD'],
+  },
+  {
+    role: 'Analista Desenvolvedor Frontend',
+    company: 'Clude',
+    type: 'Tempo integral',
+    period: 'Fev 2020 — Mar 2022',
+    location: 'São Paulo',
+    description: 'Desenvolvimento de aplicações web responsivas com React.JS. HTML, CSS + Sass, Bootstrap, JavaScript, WordPress e Elementor. Foco em usabilidade e experiência do usuário.',
+    tech: ['React', 'JavaScript', 'Sass', 'Bootstrap', 'WordPress', 'Git'],
+  },
+]
+
+export const education: Education[] = [
+  {
+    institution: 'Universidade São Judas Tadeu',
+    degree: 'Pós-graduação — Inteligência Artificial e Ciência de Dados',
+    period: 'Jun 2026 — Cursando',
+    description: 'Deep Learning, Big Data, Analytics e automação de sistemas inteligentes. Modelos de ML e redes neurais aplicados ao desenvolvimento de software.',
+  },
+  {
+    institution: 'Universidade São Judas Tadeu',
+    degree: 'Análise e Desenvolvimento de Sistemas',
+    period: 'Jul 2025 — Jul 2026',
+  },
+]
+
 export const skills = {
-  frontend: ['React', 'Next.js', 'TypeScript', 'JavaScript', 'Tailwind CSS', 'Material UI', 'shadcn/ui', 'Bulma', 'Redux Toolkit', 'Zustand', 'Recharts', 'Three.js'],
-  backend: ['Node.js', 'Express', 'Java', 'Spring Boot', 'Python', 'Firebase', 'SQL Server'],
-  tools: ['Vite', 'Git', 'Playwright', 'Vitest', 'ESLint', 'Vercel', 'Netlify', 'Render'],
-  ai: ['Google Gemini', 'LangGraph', 'RAG', 'Claude Code'],
+  frontend: ['React', 'Next.js', 'Angular', 'TypeScript', 'JavaScript', 'Tailwind CSS', 'Material UI', 'shadcn/ui', 'Styled Components', 'Bulma', 'Sass', 'Redux Toolkit', 'Zustand', 'Recharts', 'Three.js'],
+  backend: ['Node.js', 'Express', 'Java', 'Spring Boot', 'Python', 'Firebase', 'SQL Server', 'REST APIs'],
+  cloud: ['Azure DevOps', 'Azure Container Apps', 'Docker', 'AWS', 'Nginx', 'Vercel', 'Netlify', 'Render'],
+  tools: ['Git', 'GitHub Actions', 'CI/CD', 'Playwright', 'Vitest', 'ESLint', 'Vite', 'WordPress'],
+  ai: ['Google Gemini', 'LangGraph', 'RAG', 'Claude Code', 'Deep Learning', 'Big Data'],
 }
+
+export const certifications = [
+  'Interação Humano-Computador e UX — Universidade São Judas Tadeu',
+  'Acessibilidade com React — Rocketseat',
+  '75+ certificações em tecnologias frontend, backend e cloud',
+]
 
 export const profile = {
   name: 'Renan Augusto',
   fullName: 'Renan Augusto dos Santos',
-  role: 'Desenvolvedor Frontend Senior',
+  role: 'Senior Frontend Engineer',
+  headline: 'Especialista em Ecossistema React, TypeScript & Next.js | Arquitetura de Software & Cloud (Azure DevOps)',
+  location: 'São Paulo, Brasil',
   github: 'https://github.com/renanfrontend',
   linkedin: 'https://linkedin.com/in/renan-augusto-santos',
   email: 'renan.gabba@gmail.com',
   avatar: 'https://avatars.githubusercontent.com/u/146970438?v=4',
+  connections: '500+',
+  yearsExperience: '+5',
 }
