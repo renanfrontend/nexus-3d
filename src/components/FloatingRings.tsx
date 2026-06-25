@@ -19,9 +19,9 @@ function Ring({ radius, tube, color, speed, tilt }: {
       <meshStandardMaterial
         color={color}
         emissive={color}
-        emissiveIntensity={0.6}
+        emissiveIntensity={0.8}
         transparent
-        opacity={0.25}
+        opacity={0.2}
         toneMapped={false}
         side={THREE.DoubleSide}
       />
@@ -32,11 +32,11 @@ function Ring({ radius, tube, color, speed, tilt }: {
 export default function FloatingRings() {
   return (
     <group>
-      <Ring radius={4} tube={0.02} color="#00c8ff" speed={0.2} tilt={[0.5, 0, 0]} />
-      <Ring radius={4.5} tube={0.015} color="#0088ff" speed={-0.15} tilt={[1.2, 0.3, 0]} />
-      <Ring radius={5} tube={0.01} color="#00ffaa" speed={0.1} tilt={[0.8, -0.5, 0.3]} />
-      <Ring radius={3.5} tube={0.025} color="#8800ff" speed={-0.25} tilt={[-0.3, 0.8, 0]} />
-      <Ring radius={5.5} tube={0.008} color="#ff0088" speed={0.08} tilt={[0.2, 1.2, 0.5]} />
+      <Ring radius={4} tube={0.02} color="#00ff41" speed={0.2} tilt={[0.5, 0, 0]} />
+      <Ring radius={4.5} tube={0.015} color="#00cc33" speed={-0.15} tilt={[1.2, 0.3, 0]} />
+      <Ring radius={5} tube={0.01} color="#00ff88" speed={0.1} tilt={[0.8, -0.5, 0.3]} />
+      <Ring radius={3.5} tube={0.025} color="#33ff00" speed={-0.25} tilt={[-0.3, 0.8, 0]} />
+      <Ring radius={5.5} tube={0.008} color="#00ff41" speed={0.08} tilt={[0.2, 1.2, 0.5]} />
     </group>
   )
 }

@@ -19,7 +19,7 @@ export default function GridFloor() {
         transparent
         uniforms={{
           uTime: { value: 0 },
-          uColor: { value: new THREE.Color('#00c8ff') },
+          uColor: { value: new THREE.Color('#00ff41') },
         }}
         vertexShader={`
           varying vec2 vUv;
@@ -41,9 +41,9 @@ export default function GridFloor() {
             float dist = distance(vUv, vec2(0.5));
             float fade = 1.0 - smoothstep(0.0, 0.5, dist);
 
-            float pulse = sin(dist * 20.0 - uTime * 2.0) * 0.5 + 0.5;
+            float pulse = sin(dist * 20.0 - uTime * 3.0) * 0.5 + 0.5;
 
-            float alpha = gridAlpha * fade * 0.15 * (0.5 + pulse * 0.5);
+            float alpha = gridAlpha * fade * 0.2 * (0.5 + pulse * 0.5);
             gl_FragColor = vec4(uColor, alpha);
           }
         `}

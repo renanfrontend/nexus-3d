@@ -1,13 +1,14 @@
 import { Suspense } from 'react'
 import { Canvas } from '@react-three/fiber'
 import { OrbitControls, Environment, Stars } from '@react-three/drei'
-import { EffectComposer, Bloom, ChromaticAberration, Vignette, Noise } from '@react-three/postprocessing'
+import { EffectComposer, Bloom, ChromaticAberration, Vignette } from '@react-three/postprocessing'
 import { BlendFunction } from 'postprocessing'
 import * as THREE from 'three'
 import ParticleField from './ParticleField'
 import NeuralNetwork from './NeuralNetwork'
-import HolographicSphere from './HolographicSphere'
+import HelmetModel from './HelmetModel'
 import FloatingRings from './FloatingRings'
+import MatrixRain from './MatrixRain'
 import DataStream from './DataStream'
 import GridFloor from './GridFloor'
 
@@ -15,25 +16,28 @@ export default function Scene() {
   return (
     <Canvas
       camera={{ position: [0, 2, 12], fov: 60 }}
-      gl={{ antialias: true, toneMapping: THREE.ACESFilmicToneMapping, toneMappingExposure: 1.2 }}
+      gl={{ antialias: true, toneMapping: THREE.ACESFilmicToneMapping, toneMappingExposure: 1.5 }}
       style={{ position: 'fixed', inset: 0 }}
     >
-      <color attach="background" args={['#000008']} />
-      <fog attach="fog" args={['#000008', 15, 45]} />
+      <color attach="background" args={['#000a00']} />
+      <fog attach="fog" args={['#000a00', 15, 50]} />
 
-      <ambientLight intensity={0.1} />
-      <pointLight position={[0, 5, 0]} intensity={2} color="#00c8ff" />
-      <pointLight position={[-5, -3, 5]} intensity={1} color="#8800ff" />
-      <pointLight position={[5, -3, -5]} intensity={1} color="#00ffaa" />
+      <ambientLight intensity={0.15} />
+      <pointLight position={[0, 5, 3]} intensity={3} color="#00ff41" />
+      <pointLight position={[-5, -3, 5]} intensity={1.5} color="#00ff41" />
+      <pointLight position={[5, -3, -5]} intensity={1} color="#00cc33" />
+      <pointLight position={[0, 0, 5]} intensity={2} color="#00ff88" />
+      <spotLight position={[0, 10, 0]} angle={0.5} penumbra={1} intensity={2} color="#00ff41" />
 
       <Suspense fallback={null}>
+        <HelmetModel />
         <NeuralNetwork />
-        <HolographicSphere />
         <FloatingRings />
-        <ParticleField count={8000} />
+        <ParticleField count={6000} />
+        <MatrixRain count={2000} />
         <DataStream count={300} />
         <GridFloor />
-        <Stars radius={50} depth={80} count={3000} factor={3} saturation={0.5} fade speed={0.5} />
+        <Stars radius={50} depth={80} count={2000} factor={2} saturation={0.2} fade speed={0.3} />
         <Environment preset="night" />
       </Suspense>
 
@@ -48,17 +52,16 @@ export default function Scene() {
 
       <EffectComposer>
         <Bloom
-          intensity={1.5}
+          intensity={2}
           luminanceThreshold={0.1}
           luminanceSmoothing={0.9}
           mipmapBlur
         />
         <ChromaticAberration
           blendFunction={BlendFunction.NORMAL}
-          offset={new THREE.Vector2(0.0005, 0.0005)}
+          offset={new THREE.Vector2(0.0008, 0.0008)}
         />
-        <Vignette darkness={0.7} offset={0.3} />
-        <Noise opacity={0.03} blendFunction={BlendFunction.OVERLAY} />
+        <Vignette darkness={0.8} offset={0.3} />
       </EffectComposer>
     </Canvas>
   )

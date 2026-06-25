@@ -30,7 +30,7 @@ export default function CustomCursor() {
           width: 20,
           height: 20,
           borderRadius: '50%',
-          border: '2px solid rgba(0, 200, 255, 0.8)',
+          border: '2px solid rgba(0, 255, 65, 0.8)',
           transition: 'transform 0.05s ease-out',
           mixBlendMode: 'difference',
         }}
@@ -42,7 +42,7 @@ export default function CustomCursor() {
           width: 40,
           height: 40,
           borderRadius: '50%',
-          background: 'radial-gradient(circle, rgba(0, 200, 255, 0.15), transparent 70%)',
+          background: 'radial-gradient(circle, rgba(0, 255, 65, 0.2), transparent 70%)',
           transition: 'transform 0.15s ease-out',
         }}
       />

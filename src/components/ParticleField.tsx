@@ -15,9 +15,9 @@ export default function ParticleField({ count = 5000 }) {
       pos[i3 + 1] = (Math.random() - 0.5) * 50
       pos[i3 + 2] = (Math.random() - 0.5) * 50
       const t = Math.random()
-      col[i3] = t * 0.0
-      col[i3 + 1] = t * 0.78
-      col[i3 + 2] = t * 1.0
+      col[i3] = t * 0.1
+      col[i3 + 1] = t * 0.9 + 0.1
+      col[i3 + 2] = t * 0.2
     }
     geo.setAttribute('position', new THREE.BufferAttribute(pos, 3))
     geo.setAttribute('color', new THREE.BufferAttribute(col, 3))
@@ -32,7 +32,7 @@ export default function ParticleField({ count = 5000 }) {
 
   return (
     <points ref={mesh} geometry={geometry}>
-      <pointsMaterial size={0.08} vertexColors transparent opacity={0.6} sizeAttenuation />
+      <pointsMaterial size={0.08} vertexColors transparent opacity={0.5} sizeAttenuation />
     </points>
   )
 }

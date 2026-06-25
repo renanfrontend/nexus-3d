@@ -32,7 +32,7 @@ export default function DataStream({ count = 200 }) {
 
   return (
     <points ref={ref} geometry={geometry}>
-      <pointsMaterial color="#00ffcc" size={0.12} transparent opacity={0.5} sizeAttenuation />
+      <pointsMaterial color="#00ff41" size={0.12} transparent opacity={0.4} sizeAttenuation />
     </points>
   )
 }

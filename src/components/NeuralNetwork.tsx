@@ -34,7 +34,7 @@ export default function NeuralNetwork() {
           if (Math.random() > 0.4) {
             lp.push(n[i].x, n[i].y, n[i].z, n[j].x, n[j].y, n[j].z)
             const intensity = Math.random() * 0.5 + 0.1
-            lc.push(0, intensity * 0.8, intensity, 0, intensity * 0.8, intensity)
+            lc.push(0, intensity, intensity * 0.2, 0, intensity, intensity * 0.2)
           }
         }
       }
@@ -65,9 +65,9 @@ export default function NeuralNetwork() {
         <mesh key={i} position={pos}>
           <sphereGeometry args={[0.08, 16, 16]} />
           <meshStandardMaterial
-            color="#00c8ff"
-            emissive="#00c8ff"
-            emissiveIntensity={1.5}
+            color="#00ff41"
+            emissive="#00ff41"
+            emissiveIntensity={2}
             toneMapped={false}
           />
         </mesh>
